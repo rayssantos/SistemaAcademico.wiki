@@ -4,12 +4,12 @@
  O sistema cadastra no banco de dados as disciplinas de acordo com o curso e as opções do aluno.
 
 ### ATORES
-1. Aluno
-2.Secretário
+ 1. Aluno
+ 2.Secretário
 
 
 ### PRÉ-CONDIÇÕES
-1. Cadastrar aluno
+ 1. Cadastrar aluno
 
 ### Fluxo principal
 1.Secretário acessa o cadastro de disciplinas
