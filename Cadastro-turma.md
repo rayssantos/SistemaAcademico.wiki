@@ -7,7 +7,7 @@
 1.Secretário
 
 
-###PRÉ-CONDIÇÕES
+### PRÉ-CONDIÇÕES
 1. Cadastrar aluno
 
 
@@ -26,12 +26,12 @@
 
 7.  O Sistema exibe mensagem  "Disciplina salva com sucesso"
 
-###FLUXOS ALTERNATIVOS
+### FLUXOS ALTERNATIVOS
 Caso o usuário não esteja cadastrado em nenhum curso não será possivel cadastrar a disciplina
 
 Caso a disciplina desejada já esteja cadastrada, o sistema deverá reproduzir um alerta "Disciplina já cadastrada"
 
-###ESTRUTURA DE DADOS
+### ESTRUTURA DE DADOS
 1 .CURSO
 
 2.NOME DO PROFESSOR
