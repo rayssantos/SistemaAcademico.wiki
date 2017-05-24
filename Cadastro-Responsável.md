@@ -4,7 +4,7 @@
 O sistema irá cadastrar as informações do responsável pelo aluno no banco de dados do sistema acadêmico.
 
 ### ATORES
-1.Secretário
+1. Secretário
 
 ### PRÉ-CONDIÇÕES
 1. Cadastrar aluno 
@@ -25,7 +25,7 @@ O sistema irá cadastrar as informações do responsável pelo aluno no banco de
 5. O cadastro é gerado após a confirmação do sistema através da mensagem "Cadastro efetuado com sucesso!"
 
 ### FLUXOS ALTERNATIVOS
-1.Resposável já tem cadastro no sistema
+1. Responsável já tem cadastro no sistema
 
 2. Caso o responsável já tenha cadastro no sistema, é exibido a mensagem de alerta "Já possui cadastro".
 
@@ -42,10 +42,11 @@ O sistema irá cadastrar as informações do responsável pelo aluno no banco de
 
 3. CPF 
 
-4.Telefone 
+4. Telefone 
 
-5.Endereço
+5. Endereço
 
 ### REGRAS DE NEGÓCIO 
 RN1. É indispensável que o responsável tenha CPF
-RN3. O Sistema deve negar a realização do cadastro caso houver cadastro feito com CPF utilizado
+
+RN2. O Sistema deve negar a realização do cadastro caso houver cadastro feito com CPF utilizado
