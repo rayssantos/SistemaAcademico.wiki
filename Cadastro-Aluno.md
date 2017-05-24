@@ -20,24 +20,24 @@ O sistema irá cadastrar o aluno no banco de dados do sistema acadêmico.
 
 ### FLUXO PRINCIPAL
 
-1. A secretária responsável cadastramento do aluno entra com seu perfil de usuário;
+1. A secretária responsável pelo cadastramento do aluno entra com seu perfil de usuário;
 
-2. Acessa a tela de cadastros 
+2. Acessa a tela de cadastros;
 
-3. A secretária inseri informações sobre o usuário (Nome, CPF, Endereço, Data de nascimento, Opção de curso)
+3. A secretária inseri informações sobre o usuário (Nome, CPF, Endereço, Data de nascimento, Opção de curso);
 
-4. Salvar todos os dados
+4. Salvar todos os dados;
 
-5. O cadastro é gerado após a confirmação do sistema através da mensagem "Cadastro efetuado com sucesso!"
+5. O cadastro é gerado após a confirmação do sistema através da mensagem "Cadastro efetuado com sucesso!";
 
 ### FLUXOS ALTERNATIVOS
-1. Aluno já tem cadastro no sistema
+1. Aluno já tem cadastro no sistema;
 
-2. Caso o aluno já tenha cadastro no sistema é exibido a mensagem de alerta "Já possui cadastro"
+2. Caso o aluno já tenha cadastro no sistema é exibido a mensagem de alerta "Já possui cadastro";
 
-3. CPF não registrado
+3. CPF não registrado;
 
-4. Caso o aluno esteja com o CPF inativo
+4. Caso o aluno esteja com o CPF inativo;
 
 
 
