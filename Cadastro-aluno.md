@@ -9,7 +9,7 @@ O sistema irá cadastrar o aluno no banco de dados do sistema acadêmico.
 
 2. Responsável
 
-3.Secretário
+3. Secretário
 
 ### PRÉ-CONDIÇÕES
 1. Cadastrar turma
@@ -50,9 +50,9 @@ O sistema irá cadastrar o aluno no banco de dados do sistema acadêmico.
 
 4. CPF do responsável (obrigatório)
 
-5.Telefone do responsável
+5. Telefone do responsável
 
-6.Endereço do aluno e responsável 
+6. Endereço do aluno e responsável 
 
 
 ### REGRAS DE NEGÓCIO
