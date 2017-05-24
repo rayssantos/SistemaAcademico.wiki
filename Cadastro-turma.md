@@ -43,6 +43,7 @@ Caso a disciplina desejada já esteja cadastrada, o sistema deverá reproduzir u
 5.CARGA HORÁRIA
 
 ###REGRAS DE NEGÓCIO
+
 RN1. O sistema não deve cadastrar disciplinas com o mesmo nome
 
 RN2 O aluno precisa estar cadastrado em algum curso para poder ter o cadastro de disciplina
