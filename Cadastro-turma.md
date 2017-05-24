@@ -42,7 +42,7 @@ Caso a disciplina desejada já esteja cadastrada, o sistema deverá reproduzir u
 
 5.CARGA HORÁRIA
 
-###REGRAS DE NEGÓCIO
+### REGRAS DE NEGÓCIO
 
 RN1. O sistema não deve cadastrar disciplinas com o mesmo nome
 
