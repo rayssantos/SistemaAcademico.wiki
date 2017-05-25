@@ -5,4 +5,4 @@
 * [Cadastro de professores](https://github.com/rayssantos/sistema-acad-mico/wiki/Cadastro-Professor)
 * [Cadastro de curso]()
 * [Cadastro disciplina](https://github.com/rayssantos/sistema-acad-mico/wiki/Cadastro-Disciplina)
-* [Cadastro responsável]()
+* [Cadastro responsável](https://github.com/rayssantos/sistema-acad-mico/wiki/Cadastro-Respons%C3%A1vel)
