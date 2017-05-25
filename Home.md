@@ -4,4 +4,5 @@
 * [Cadastro de turmas]()
 * [Cadastro de professores]()
 * [Cadastro de curso]()
-* [Cadastro disciplina]()
+* [Cadastro disciplina](https://github.com/rayssantos/sistema-acad-mico/wiki/Cadastro-Disciplina)
+* [Cadastro responsável] ()
