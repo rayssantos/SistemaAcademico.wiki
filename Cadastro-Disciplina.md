@@ -16,6 +16,8 @@ O sistema cadastra no banco de dados as disciplinas de acordo com o curso e as o
 
 2. O Sistema exibe as disciplinas já cadastradas (exibir todos os campos do cadastro)
 
+
+
 3. Usuário seleciona opção "Cadastrar Disciplina"
 
 4. Sistema exibe a tela de cadastro de disciplinas(NOME, CURSO, PROFESSOR, CARGA HORÁRIA)
@@ -47,3 +49,4 @@ RN1. O sistema não deve cadastrar disciplinas com o mesmo nome
 
 RN2. O aluno precisa estar cadastrado em algum curso para poder ter o cadastro de disciplina
 
+RN3. O aluno deverá se cadastrar apenas nas disciplinas que correspondam ao ano atual de seu curso.
