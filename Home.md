@@ -1,1 +1,1 @@
-Welcome to the sistema-acad-mico wiki!
+Welcome to the sistema acadêmico wiki!
