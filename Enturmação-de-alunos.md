@@ -1,17 +1,17 @@
-###DESCRIÇÃO
+### DESCRIÇÃO
 
 O sistema ira incluir o aluno cadastrado em uma turma
 
-###ATORES
+### ATORES
 
 1.Secretária
 
-###PRÉ-CONDIÇÕES
+### PRÉ-CONDIÇÕES
 
 1.Cadastrar Aluno
 2.Cadastrar Turma
 
-###FLUXO PRINCIPAL
+### FLUXO PRINCIPAL
 
 1.responsável pela enturmação acessa a tela de enturmação
 
@@ -45,7 +45,7 @@ O sistema ira incluir o aluno cadastrado em uma turma
 
 16.Sistema exibe mensagem de sucesso "Aluno(s) enturmado com sucesso"
 
-###FLUXOS ALTERNATIVOS
+### FLUXOS ALTERNATIVOS
 
 Fluxo alternativo - Passo 8 (verificar o limite de alunos por turma)
 
@@ -55,7 +55,7 @@ Fluxo alternativo - Passo 8 (verificar o limite de alunos por turma)
 
 3.O sistema NÃO efetua enturmação
 
-###ESTRUTURA DE DADOS
+### ESTRUTURA DE DADOS
 
 1.ENTURMAÇÃO
 
@@ -67,7 +67,7 @@ Fluxo alternativo - Passo 8 (verificar o limite de alunos por turma)
 
 5.FUNCIONÁRIO
 
-###REGRAS DE NEGÓCIO
+### REGRAS DE NEGÓCIO
 
 (RN1) Validar limite de alunos por turma
 
