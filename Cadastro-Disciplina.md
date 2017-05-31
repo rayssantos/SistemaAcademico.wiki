@@ -11,7 +11,7 @@ O sistema cadastra no banco de dados as disciplinas de acordo com o curso e as o
 ### PRÉ-CONDIÇÕES
 1. Cadastrar aluno
 
-### Fluxo principal
+### FLUXO PRINCIPAL
 1. Secretário acessa o cadastro de disciplinas
 
 2. O Sistema exibe as disciplinas já cadastradas (exibir todos os campos do cadastro)
