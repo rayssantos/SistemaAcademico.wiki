@@ -46,7 +46,7 @@
 
 3.NOTA
 
-4.REGRAS DE NEGÓCIO
+### REGRAS DE NEGÓCIO
 
 RN1 Validar nota
 1.O sistema não aceita notas maiores que dez ou menores que 7
