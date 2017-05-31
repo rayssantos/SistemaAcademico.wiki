@@ -21,29 +21,15 @@
 # FINANCEIRO
 
 * [Imprimir carnê](https://github.com/rayssantos/sistema-acad-mico/wiki/Impress%C3%A3o-do-Carn%C3%AA)
-
-
-*[Imprimir carnê]()
-
-
-*[Imprimir carnê]()
-
-
-*[Enviar carnê por Email]()
-
-
-*[Consolidar extrato bancário]()
-
-
-*[Cancelar Mensalidades]()
-
-*[Efetuar Pagamento das Mensalidades]()
-
-*[Imprimir recibo de pagamento]()
-
-*[Negociar mensalidade em atraso]()
-
-*[Consultar extrato financeiro]()
+* [Imprimir carnê]()
+* [Imprimir carnê]()
+* [Enviar carnê por Email]()
+* [Consolidar extrato bancário]()
+* [Cancelar Mensalidades]()
+* [Efetuar Pagamento das Mensalidades]()
+* [Imprimir recibo de pagamento]()
+* [Negociar mensalidade em atraso]()
+* [Consultar extrato financeiro]()
 
 # RELATÓRIOS
 
