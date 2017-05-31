@@ -1,12 +1,12 @@
-###DESCRIÇÃO
+### DESCRIÇÃO
 
 1.Agendar avaliação para ser realizada em alguma turma em específico  
 
-###ATORE(S)
+### ATORE(S)
 
 1.Professor
 
-###PRÉ-CONDIÇÕES
+### PRÉ-CONDIÇÕES
 
 1.Cadastrar aluno
 
@@ -16,7 +16,7 @@
 
 4.Cadastrar professor
 
-###FLUXO PRINCIPAL
+### FLUXO PRINCIPAL
 
 1.O professor acessa a tela de agendar avaliação
 
@@ -32,7 +32,7 @@
 
 7. Validação da RN1
 
-###FLUXOS ALTERNATIVOS
+### FLUXOS ALTERNATIVOS
 
 1.Usuário digita uma data de final de semana, feriado ou num horário que já existe uma prova marcada, ou ainda em algum dia que não terá aula da referida disciplina
 
@@ -40,11 +40,11 @@
 
 3.O sistema não conclui o agendamento
 
-###ESTRUTURA DE DADOS
+### ESTRUTURA DE DADOS
 
 1.NOTAS DO ALUNOS
 
-###REGRAS DE NEGÓCIO
+### REGRAS DE NEGÓCIO
 
 RN1 (Validar data de agendamento)
 
