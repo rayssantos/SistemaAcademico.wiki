@@ -21,18 +21,28 @@
 # FINANCEIRO
 
 *Imprimir carnê
+
 *Enviar carnê por e-mail
+
 *Consolidar extrato bancário
+
 *Cancelar mensalidade
+
 *Efetuar pagamento de mensalidade
+
 *Imprimir recibo de pagamento
+
 *Negociar mensalidade em atraso
+
 *Consultar extrato financeiro
 
 # RELATÓRIOS
 
 *Ficha financeira do aluno
+
 *Ficha acadêmica do aluno
+
 *Relação de alunos por turma
+
 *Extrato financeiro de mensalidades
 
