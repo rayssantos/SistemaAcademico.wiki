@@ -4,19 +4,18 @@
 O sistema cadastra no banco de dados as disciplinas de acordo com o curso e as opções do aluno.
 
 ### ATORES
-1. Aluno
-2. Secretário
+
+1. Secretário
 
 
 ### PRÉ-CONDIÇÕES
-1. Cadastrar aluno
+1. Cadastro professores
+2.Cadastro disciplina
 
 ### FLUXO PRINCIPAL
 1. Secretário acessa o cadastro de disciplinas
 
 2. O Sistema exibe as disciplinas já cadastradas (exibir todos os campos do cadastro)
-
-
 
 3. Usuário seleciona opção "Cadastrar Disciplina"
 
@@ -34,6 +33,7 @@ Caso o usuário não esteja cadastrado em nenhum curso não será possível cada
 Caso a disciplina desejada já esteja cadastrada, o sistema deverá reproduzir um alerta "Disciplina já cadastrada"
 
 ### ESTRUTURA DE DADOS
+
 1. CURSO
 
 2. NOME DO PROFESSOR
@@ -45,6 +45,7 @@ Caso a disciplina desejada já esteja cadastrada, o sistema deverá reproduzir u
 5. CARGA HORÁRIA
 
 ### REGRAS DE NEGÓCIO
+
 RN1. O sistema não deve cadastrar disciplinas com o mesmo nome
 
 RN2. O aluno precisa estar cadastrado em algum curso para poder ter o cadastro de disciplina
