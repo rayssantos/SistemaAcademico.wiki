@@ -20,7 +20,8 @@
 
 # FINANCEIRO
 
-*Imprimir carnê
+* [Imprimir carnê](https://github.com/rayssantos/sistema-acad-mico/wiki/Impress%C3%A3o-do-Carn%C3%AA)
+
 
 *Enviar carnê por e-mail
 
