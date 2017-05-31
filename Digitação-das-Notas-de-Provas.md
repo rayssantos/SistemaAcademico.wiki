@@ -1,42 +1,55 @@
-DESCRIÇÃO
+### DESCRIÇÃO
+1.Inserir notas das avaliações, trabalhos ou boletim no sistema
 
-Inserir notas das avaliações no sistema
-ATORE(S)
+### ATORE(S)
+1.Professor
 
-Professor
-PRÉ-CONDIÇÕES
+### PRÉ-CONDIÇÕES
+1.Cadastrar aluno
 
-Cadastrar aluno
-Cadastrar turma
-Cadastrar disciplina
-Cadastrar professor
-FLUXO PRINCIPAL
+2.Cadastrar turma
 
-Usuário acessa a tela de gerenciamento de notas dos alunos
-Sistema mostra a seleção de turmas na qual o professor dá aula (apenas do ano letivo atual)
-Usuário seleciona turma na qual está o(s) aluno(s) que terá sua nota inserida
-Sistema vai exibir alunos enturmados naquela turma, com um text box para a nota de cada avaliação feita
-Usuário digita as notas dos alunos no text box
-Usuário clica em "ATUALIZAR NOTA DAS AVALIAÇÕES"
-Validar RN1 (Validar nota)
-Sistema vai atualizar a tela de gerenciamento de notas do aluno
-FLUXOS ALTERNATIVOS
+3.Cadastrar disciplina
 
-Fluxo alternativo - Passo 7 (Validar nota)
+4.Cadastrar professor
 
-Usuário digita uma nota inválida
-O sistema exibe a mensagem "Nota inválida!"
-O sistema não efetua a atualização e deixa como estava antes
-ESTRUTURA DE DADOS
+5.Cadastrar responsável
 
-Digitar nota
+### FLUXO PRINCIPAL
+1.Usuário acessa a tela de gerenciamento de notas dos alunos
 
-CPF ALUNO
-NÚMERO TURMA
-NOTA
-REGRAS DE NEGÓCIO
+2.Sistema mostra a seleção de turmas na qual o professor dá aula (apenas do ano letivo atual)
 
-RN1 Validar a amplitude da nota
+3.Usuário seleciona turma na qual está o(s) aluno(s) que terá sua nota inserida
 
-Sistema não pode aceitar nota maior que 10.0
-Sistema não pode aceitar nota menor que 0.0
+4.Sistema vai exibir alunos enturmados naquela turma, com um text box para a nota de cada avaliação feita
+
+5.Usuário digita as notas dos alunos no text box
+
+6.Usuário clica em "ATUALIZAR NOTA DAS AVALIAÇÕES"
+
+7.Validar RN1 (Validar nota)
+
+8.Sistema vai atualizar a tela de gerenciamento de notas do aluno
+
+### FLUXOS ALTERNATIVOS
+1.Usuário digita uma nota inválida
+
+2.O sistema exibe a mensagem "Nota inválida!"
+
+3.O sistema não efetua a atualização e deixa como estava antes
+
+### ESTRUTURA DE DADOS
+1.CPF ALUNO
+
+2.NÚMERO TURMA
+
+3.NOTA
+
+4.REGRAS DE NEGÓCIO
+
+RN1 Validar nota
+1.O sistema não aceita notas maiores que dez ou menores que 7
+
+RN2 Validar prazo de entrega de nota
+1.As notas devem ser entregues no prazo especificado
