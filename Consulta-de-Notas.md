@@ -1,21 +1,26 @@
-DESCRIÇÃO
+### DESCRIÇÃO
+1.Consultar notas de trabalhos, avaliações
+ 
+### ATORE(S)
+1.Aluno
 
-Consultar notas que o aluno deseja
-ATORE(S)
+### PRÉ-CONDIÇÕES
+1.Cadastrar aluno
 
-Aluno
-PRÉ-CONDIÇÕES
+2.Cadastrar turma
 
-Cadastrar aluno
-Cadastrar turma
-Cadastrar disciplina
-Cadastrar professor
-FLUXO PRINCIPAL
+3.Cadastrar disciplina
 
-Usuário acessa a tela de consultar notas de trabalho dos alunos
-Sistema mostra uma lista com a nota de cada trabalho e avaliação do aluno
-ESTRUTURA DE DADOS
+4.Cadastrar professor
 
-Digitar nota
+5.Cadastrar responsável
 
-NOTAS DO ALUNOS
+### FLUXO PRINCIPAL
+1.Usuário acessa a tela de consultar nota (provas, trabalhos, boletim)
+
+2.Sistema exibe uma tela com as notas do aluno
+
+### ESTRUTURA DE DADOS
+
+1.Digitar nota
+
