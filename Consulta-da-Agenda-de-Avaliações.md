@@ -1,22 +1,25 @@
-DESCRIÇÃO
+### DESCRIÇÃO
+Consultar avaliações marcadas
 
-Consultar quais avaliações estão marcadas
-ATORE(S)
+### ATORE(S)
+1.Aluno
 
-Aluno
-Professor
-PRÉ-CONDIÇÕES
+2.Professor
 
-Cadastrar aluno
-Cadastrar turma
-Cadastrar disciplina
-Cadastrar professor
-FLUXO PRINCIPAL
+### PRÉ-CONDIÇÕES
 
-Usuário acessa a tela de consultar de avaliações
-Sistema mostra uma lista com as datas das avaliações marcadas (se houver)
-ESTRUTURA DE DADOS
+1.Cadastrar aluno
 
-Digitar nota
+2.Cadastrar turma
 
-NOTAS DO ALUNOS
+3.Cadastrar disciplina
+
+4.Cadastrar professor
+
+### FLUXO PRINCIPAL
+1.Usuário acessa a tela de consultar de avaliações
+
+2.Sistema mostra uma lista com as datas das avaliações já marcadas
+
+### ESTRUTURA DE DADOS
+1.Nota de alunos
