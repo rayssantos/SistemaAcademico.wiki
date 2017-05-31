@@ -49,7 +49,9 @@
 ### REGRAS DE NEGÓCIO
 
 RN1 Validar nota
+
 1.O sistema não aceita notas maiores que dez ou menores que 7
 
 RN2 Validar prazo de entrega de nota
+
 1.As notas devem ser entregues no prazo especificado
