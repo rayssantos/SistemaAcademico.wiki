@@ -3,6 +3,7 @@
 1.Agendar avaliação para ser realizada em alguma turma em específico  
 
 ###ATORE(S)
+
 1.Professor
 
 ###PRÉ-CONDIÇÕES
@@ -21,29 +22,27 @@
 
 2.Sistema abre a seleção de turma que fazem parte da grade de aulas do referido professor
 
-3.Ele seleciona a(s) turma(s) para a qual será marcada uma avaliação e clica em agendar uma prova
+3.Ele seleciona a(s) turma(s) para a qual será marcada uma avaliação e seleciona a opção "agendar avaliação"
 
-4.Abre uma opção para inserir a disciplina, os assuntos que cairá na prova e a data que ocorrerá a prova
+4.Uma tela de opções de disciplina é exibida
 
-5.Clica em "Finalizar agendamento"
+5. O professor seleciona a disciplina desejada, os assuntos que cairá na prova e a data que ocorrerá a prova
 
-6.Validar RN1 (Validar data)
+6.Clica em "Finalizar agendamento"
 
-7.Sistema atualiza as avaliações para os alunos poderem consultar
+7. Validação da RN1
 
 ###FLUXOS ALTERNATIVOS
 
-Fluxo alternativo - Passo 6 (Validar data)
-
-1.Usuário digita uma data no passado ou em um feriado ou num horário que já existe uma prova marcada
+1.Usuário digita uma data de final de semana, feriado ou num horário que já existe uma prova marcada, ou ainda em algum dia que não terá aula da referida disciplina
 
 2.O sistema exibe mensagem "Data não permitida"
 
-3.O sistema NÃO efetua o agendamento
+3.O sistema não conclui o agendamento
 
 ###ESTRUTURA DE DADOS
 
-NOTAS DO ALUNOS
+1.NOTAS DO ALUNOS
 
 ###REGRAS DE NEGÓCIO
 
