@@ -69,12 +69,12 @@ Fluxo alternativo - Passo 8 (verificar o limite de alunos por turma)
 
 ### REGRAS DE NEGÓCIO
 
-(RN1) Validar limite de alunos por turma
+RN1.Validar limite de alunos por turma
 
-1.Sistema deve consultar o limite de alunos por turma
+RN2.Sistema deve consultar o limite de alunos por turma
 
-2.Se o limite for ultrapassado, não permitir enturmação (RN2) Validar dependências da biblioteca
+RN3.Se o limite for ultrapassado, não permitir enturmação (RN2) Validar dependências da biblioteca
 
-3.Sistema não deve permitir enturmação de alunos que possuem débitos na bibilioteca (RN3) Validar dependências financeiras
+RN4.Sistema não deve permitir enturmação de alunos que possuem débitos na bibilioteca (RN3) Validar dependências financeiras
 
-4.Sistema não deve permitir enturmação de alunos que possuem débitos financeiros
+RN5.Sistema não deve permitir enturmação de alunos que possuem débitos financeiros
