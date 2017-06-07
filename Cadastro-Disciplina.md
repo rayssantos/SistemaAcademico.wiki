@@ -10,6 +10,7 @@ O sistema cadastra no banco de dados as disciplinas de acordo com o curso e as o
 
 ### PRÉ-CONDIÇÕES
 1. Cadastro professores
+
 2.Cadastro disciplina
 
 ### FLUXO PRINCIPAL
