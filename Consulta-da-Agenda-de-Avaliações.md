@@ -17,9 +17,8 @@ Consultar avaliações marcadas
 4.Cadastrar professor
 
 ### FLUXO PRINCIPAL
-1.Usuário acessa a tela de consultar de avaliações
+1.Usuário acessa a tela de consulta de avaliações
 
-2.Sistema mostra uma lista com as datas das avaliações já marcadas
+2.Sistema mostra uma lista com as datas das avaliações marcadas
 
 ### ESTRUTURA DE DADOS
-1.Nota de alunos
