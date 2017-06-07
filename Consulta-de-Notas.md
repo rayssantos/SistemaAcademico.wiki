@@ -18,7 +18,9 @@
 ### FLUXO PRINCIPAL
 1.Usuário acessa a tela de consultar nota (provas, trabalhos, boletim)
 
-2.Sistema exibe uma tela com as notas do aluno
+2.Usuário opta por visualizar notas de trabalhos e provas, ou boletim
+
+3.Sistema exibe uma tela com as notas do aluno
 
 ### ESTRUTURA DE DADOS
 
