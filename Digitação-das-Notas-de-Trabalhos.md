@@ -15,7 +15,7 @@
 4.Cadastrar professor
 
 ### FLUXO PRINCIPAL
-1.Usuário acessa a tela de gerenciamento de notas de trabalho dos alunos
+1.Usuário acessa o menu de notas de trabalho
 
 2.Sistema mostra a seleção de turmas na qual o professor dá aula (apenas do ano letivo atual)
 
