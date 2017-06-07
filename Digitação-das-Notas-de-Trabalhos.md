@@ -17,19 +17,17 @@
 ### FLUXO PRINCIPAL
 1.Usuário acessa o menu de notas de trabalho
 
-2.Sistema mostra a seleção de turmas na qual o professor dá aula (apenas do ano letivo atual)
+2.Sistema mostra a seleção de turmas na qual o professor dá aula
 
-3.Usuário seleciona turma na qual está o(s) aluno(s) que terá sua nota inserida
+3.Usuário seleciona turma na qual o aluno a receber a nota esta inserido
 
-4.Sistema vai exibir alunos enturmados naquela turma, com um text box para a nota de cada trabalho feita
+4.Usuário digita as notas dos alunos no campo notas
 
-5.Usuário digita as notas dos alunos no text box
-
-6.Usuário clica em "ATUALIZAR NOTA DOS TRABALHOS"
+6.Usuário clica em "atualizar notas"
 
 7.Validar RN1 (Validar nota)
 
-8.Sistema vai atualizar a tela de gerenciamento de notas de trabalho do aluno
+8.Sistema vai atualizar a tela de menu de notas de trabalho
 
 ### FLUXOS ALTERNATIVOS
 1.Usuário digita uma nota inválida
