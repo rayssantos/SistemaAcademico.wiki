@@ -1,5 +1,4 @@
 ### DESCRIÇÃO
-
 Efetua a transferência do aluno para outra turma.
 
 ### ATORE(S)
@@ -46,5 +45,3 @@ Gerar mensalidade
 2.TURMA NOVA
 
 3.CPF DO ALUNO
-
-4.REGRAS DE NEGÓCIO
