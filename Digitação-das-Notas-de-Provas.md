@@ -16,7 +16,7 @@ Inserir notas das avaliações no sistema
 5.Cadastrar responsável
 
 ### FLUXO PRINCIPAL
-1.Usuário acessa a tela de gerenciamento de notas dos alunos
+1.Usuário acessa o menu de notas
 
 2.Sistema mostra a seleção de turmas na qual o professor dá aula (apenas do ano letivo atual)
 
