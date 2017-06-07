@@ -1,5 +1,5 @@
 ### DESCRIÇÃO
-Inserir notas das avaliações, trabalhos ou boletim no sistema
+Inserir notas das avaliações no sistema
 
 ### ATORE(S)
 1.Professor
