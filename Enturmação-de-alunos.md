@@ -9,11 +9,12 @@ O sistema ira incluir o aluno cadastrado em uma turma
 ### PRÉ-CONDIÇÕES
 
 1.Cadastrar Aluno
+
 2.Cadastrar Turma
 
 ### FLUXO PRINCIPAL
 
-1.responsável pela enturmação acessa a tela de enturmação
+1. usuário responsável pela efetuação da enturmação acessa a tela de enturmação
 
 2.Sistema mostra a seleção de turmas (apenas do ano letivo atual)
 
@@ -49,11 +50,11 @@ O sistema ira incluir o aluno cadastrado em uma turma
 
 Fluxo alternativo - Passo 8 (verificar o limite de alunos por turma)
 
-1.Usuário seleciona mais alunos do que permitido no cadastro da turma
+1.Usuário seleciona mais alunos do que permitido no limite do cadastro da turma
 
-2.O sistema exibe mensagem "Limite de turma ultrapassado"
+2.O sistema exibe mensagem "Limite de turma excedido"
 
-3.O sistema NÃO efetua enturmação
+3.O sistema não autoriza a enturmação
 
 ### ESTRUTURA DE DADOS
 
@@ -71,10 +72,6 @@ Fluxo alternativo - Passo 8 (verificar o limite de alunos por turma)
 
 RN1.Validar limite de alunos por turma
 
-RN2.Sistema deve consultar o limite de alunos por turma
+RN2.Se a quantidade de alunos exceder o limite, o sistema nao efetua a enturmação
 
-RN3.Se o limite for ultrapassado, não permitir enturmação (RN2) Validar dependências da biblioteca
-
-RN4.Sistema não deve permitir enturmação de alunos que possuem débitos na bibilioteca (RN3) Validar dependências financeiras
-
-RN5.Sistema não deve permitir enturmação de alunos que possuem débitos financeiros
+RN3. O Sistema não deve permitir enturmação de alunos que estão com debito referente a mensalidade em aberto
