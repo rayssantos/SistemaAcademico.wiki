@@ -22,7 +22,7 @@
 
 2.Sistema abre a seleção de turma que fazem parte da grade de aulas do referido professor
 
-3.Ele seleciona a(s) turma(s) para a qual será marcada uma avaliação e seleciona a opção "agendar avaliação"
+3.Ele seleciona as turmas que realizarão a avaliação e seleciona a opção "agendar avaliação"
 
 4.Uma tela de opções de disciplina é exibida
 
